@@ -1,0 +1,25 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace AuraPerfume.Models
+{
+    public class Product
+    {
+        public Guid Id {get; set;}
+        public Guid VendorId {get; set;}
+        public String Title {get; set;} = String.Empty;
+        public String Description{get; set;} =String.Empty;
+        public decimal PriceJOD {get; set;}
+        public int StockQuantity {get; set;}
+        public String OilfactoryFamily {get; set;}= String.Empty;
+        public String Concentration {get; set;} =String.Empty;
+        public int BottleSizeML {get; set;}
+        public bool IsActive {get; set;} = true; 
+        public VendorProfile vendorProfile {get; set;} = null!;
+
+        public ICollection<Product> Products {get;set;} = new List<Product>();
+
+    }
+}
