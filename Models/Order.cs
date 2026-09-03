@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Threading.Tasks;
 
@@ -12,8 +13,9 @@ namespace AuraPerfume.Models
     public class Order
     {
         public Guid Id {get; set;}
+        [ForeignKey(nameof(CustomerId))]
         public Guid CustomerId {get; set;} 
-        public Guid VendoreId {get; set;}
+        public Guid VendorId {get; set;}
         public Guid DriverId {get; set;}
         public decimal TotalAmountJOD {get; set;}
         public decimal DeliveryFeeJOD {get;set;}
@@ -22,7 +24,9 @@ namespace AuraPerfume.Models
         public String DeliveryPincode {get; set;} =String.Empty; 
         public DateTime CreatedAt {get;set;} =DateTime.UtcNow;
         public User Customer {get;set;} =null!; 
+        [ForeignKey(nameof(VendorId))]
         public VendorProfile vendorProfile {get;set;} =null!; 
+        [ForeignKey(nameof(DriverId))]
         public DriverProfile driverProfile {get;set;} =null!; 
 
     }

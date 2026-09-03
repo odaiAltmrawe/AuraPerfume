@@ -13,7 +13,7 @@ namespace AuraPerfume.Models
         public String Slug {get; set;}
         public String City {get; set;}
         public decimal Rating {get; set;}= 5.00m;
-        public bool IsVerifide {get;set;} = false;
+        public bool IsVerified {get;set;} = false;
         public User user {get; set;} = null!;
 
 
