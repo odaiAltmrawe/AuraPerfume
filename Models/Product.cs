@@ -8,8 +8,8 @@ namespace AuraPerfume.Models
 {
     public class Product
     {
-        public Guid Id {get; set;}
-        public Guid VendorId {get; set;}
+        public String Id {get; set;}
+        public String VendorId {get; set;}
         public String Title {get; set;} = String.Empty;
         public String Description{get; set;} =String.Empty;
         public decimal PriceJOD {get; set;}

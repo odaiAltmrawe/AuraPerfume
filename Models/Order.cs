@@ -12,11 +12,11 @@ namespace AuraPerfume.Models
 
     public class Order
     {
-        public Guid Id {get; set;}
+        public String Id {get; set;}
         [ForeignKey(nameof(CustomerId))]
-        public Guid CustomerId {get; set;} 
-        public Guid VendorId {get; set;}
-        public Guid DriverId {get; set;}
+        public String CustomerId {get; set;} 
+        public String VendorId {get; set;}
+        public String DriverId {get; set;}
         public decimal TotalAmountJOD {get; set;}
         public decimal DeliveryFeeJOD {get;set;}
         public OrderStatus orderStatus {get;set;} =OrderStatus.Pending;

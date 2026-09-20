@@ -7,8 +7,8 @@ namespace AuraPerfume.Models
 {
     public class VendorProfile
     {
-        public Guid Id {get; set;}
-        public Guid UserId {get; set;}
+        public String Id {get; set;}
+        public String UserId {get; set;}
         public String StoreName {get; set;}
         public String Slug {get; set;}
         public String City {get; set;}

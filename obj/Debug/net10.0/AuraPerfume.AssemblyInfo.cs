@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AuraPerfume")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4233d25181659202c64ee66797d6e609e6941ca6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0362852df47755192ca0863225506d357e89c4bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("AuraPerfume")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AuraPerfume")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -7,8 +7,8 @@ namespace AuraPerfume.Models
 {
     public class DriverProfile
     {
-        public Guid  Id {get; set;}
-        public Guid  UserId {get; set;}
+        public String  Id {get; set;}
+        public String  UserId {get; set;}
         public String VehicleType {get; set;} = String.Empty;
         public String LicensePlate{get; set;} = String.Empty;
         public bool IsAvailable{get; set;}= false;

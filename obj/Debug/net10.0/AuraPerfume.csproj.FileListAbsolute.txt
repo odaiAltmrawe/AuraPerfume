@@ -118,3 +118,13 @@ D:\AuraPerfume\AuraPerfume\AuraPerfume\obj\Debug\net10.0\refint\AuraPerfume.dll
 D:\AuraPerfume\AuraPerfume\AuraPerfume\obj\Debug\net10.0\AuraPerfume.pdb
 D:\AuraPerfume\AuraPerfume\AuraPerfume\obj\Debug\net10.0\AuraPerfume.genruntimeconfig.cache
 D:\AuraPerfume\AuraPerfume\AuraPerfume\obj\Debug\net10.0\ref\AuraPerfume.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\AuraPerfume\AuraPerfume\AuraPerfume\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll

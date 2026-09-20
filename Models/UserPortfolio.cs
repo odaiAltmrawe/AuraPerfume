@@ -7,8 +7,8 @@ namespace AuraPerfume.Models
 {
     public class UserPortfolio
     {
-        public Guid Id {get; set;}
-        public Guid UserId {get; set;}
+        public String Id {get; set;}
+        public String UserId {get; set;}
         public User user {get; set;} = null!;
 
     }

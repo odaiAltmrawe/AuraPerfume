@@ -7,8 +7,8 @@ namespace AuraPerfume.Models
 {
     public class Post
     {
-        public Guid Id {get;set;} 
-        public Guid CustomerId {get;set;}
+        public String Id {get;set;} 
+        public String CustomerId {get;set;}
         public String Content  {get;set;} = String.Empty;
         public int LongevityRating  {get;set;}
         public int SillageRating  {get;set;}
